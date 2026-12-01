@@ -14,7 +14,10 @@ export const Navigation = () => {
 
   const closeMenu = () => setIsOpen(false);
   const navigateToSection = (event: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-    if (window.location.pathname !== import.meta.env.BASE_URL) return;
+    const basePath = import.meta.env.BASE_URL;
+    const currentPath = window.location.pathname;
+    const isHomePage = currentPath === basePath || currentPath === `${basePath}index`;
+    if (!isHomePage) return;
 
     const target = document.querySelector(href);
     if (!target) return;
