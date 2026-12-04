@@ -123,7 +123,8 @@ const ATLAS_ROUTES: AtlasRoute[] = [
       {
         id: 'aws',
         label: 'AWS',
-        detail: 'AWS infrastructure appears in the Backstage templates and cloud cost project.',
+        detail: 'AWS appears in the Backstage templates and a Bash/AWS CLI project that copies dated Jenkins logs to S3.',
+        caseStudy: { label: 'Cloud Cost Optimization case study', href: '/projects/cloud-cost-optimization' },
       },
       {
         id: 'terraform',

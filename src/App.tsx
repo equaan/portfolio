@@ -6,8 +6,9 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
-import CaseStudyBackstageIDP from "./pages/CaseStudyBackstageIDP";
-import CaseStudyLocalGuideBooking from "./pages/CaseStudyLocalGuideBooking";
+import BackstageIDPCaseStudy from "./pages/BackstageIDPCaseStudy";
+import LocalGuideBookingCaseStudy from "./pages/LocalGuideBookingCaseStudy";
+import CloudCostOptimizationCaseStudy from "./pages/CloudCostOptimizationCaseStudy";
 import Links from "./pages/Links";
 
 // Start every page navigation at the top (SPA navigation keeps the old scroll
@@ -43,8 +44,9 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/index" element={<Index />} />
-          <Route path="/projects/backstage-idp" element={<CaseStudyBackstageIDP />} />
-          <Route path="/projects/local-guide-booking" element={<CaseStudyLocalGuideBooking />} />
+          <Route path="/projects/backstage-idp" element={<BackstageIDPCaseStudy />} />
+          <Route path="/projects/local-guide-booking" element={<LocalGuideBookingCaseStudy />} />
+          <Route path="/projects/cloud-cost-optimization" element={<CloudCostOptimizationCaseStudy />} />
           <Route path="/links" element={<Links />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
