@@ -762,3 +762,314 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+.portfolio-site .selected-work-section {
+  padding: 88px 24px 80px;
+  border-top: 1px solid hsl(var(--border));
+}
+
+.portfolio-site .selected-work-shell {
+  width: min(100%, 1120px);
+  margin-inline: auto;
+}
+
+.portfolio-site .selected-work-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(280px, 1fr);
+  align-items: end;
+  gap: 40px;
+  margin-bottom: 36px;
+}
+
+.portfolio-site .selected-work-heading h2 {
+  margin: 0;
+  font-size: 46px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.portfolio-site .selected-work-heading > p {
+  max-width: 470px;
+  margin: 0 0 3px;
+  color: hsl(var(--muted-foreground));
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.portfolio-site .selected-work-list {
+  border-top: 1px solid hsl(var(--border));
+}
+
+.portfolio-site .project-row {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  gap: 20px;
+  padding: 28px 0 30px;
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.portfolio-site .project-number {
+  padding-top: 2px;
+  color: hsl(var(--primary));
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+}
+
+.portfolio-site .project-field,
+.portfolio-site .case-study-kicker {
+  margin: 0 0 9px;
+  color: hsl(var(--accent));
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.portfolio-site .project-copy h3 {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.portfolio-site .project-description {
+  max-width: 800px;
+  margin: 12px 0 0;
+  color: hsl(var(--muted-foreground));
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.portfolio-site .project-tools,
+.portfolio-site .case-study-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 0;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.portfolio-site .project-tools li,
+.portfolio-site .case-study-tools li {
+  margin: 0 10px 0 0;
+  padding-right: 10px;
+  border-right: 1px solid hsl(var(--border));
+  color: hsl(var(--muted-foreground));
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.portfolio-site .project-tools li:last-child,
+.portfolio-site .case-study-tools li:last-child { border-right: 0; }
+
+.portfolio-site .project-actions,
+.portfolio-site .case-study-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 18px;
+}
+
+.portfolio-site .project-action,
+.portfolio-site .case-study-action {
+  min-height: 48px;
+  gap: 8px;
+  border-radius: 2px;
+  border-color: hsl(var(--foreground) / 0.35);
+  color: hsl(var(--foreground));
+  text-decoration: none;
+}
+
+.portfolio-site .project-action:hover,
+.portfolio-site .case-study-action:hover {
+  border-color: hsl(var(--primary) / 0.6);
+  background: hsl(var(--primary) / 0.08);
+  color: hsl(var(--primary));
+}
+
+.portfolio-site .project-action svg,
+.portfolio-site .case-study-action svg { width: 15px; height: 15px; }
+
+.portfolio-site .project-source-action { color: hsl(var(--muted-foreground)); }
+
+.portfolio-site .case-study-page { overflow-x: clip; }
+
+.portfolio-site .case-study-shell {
+  width: min(calc(100% - 48px), 1120px);
+  margin-inline: auto;
+  padding: 22px 0 72px;
+}
+
+.portfolio-site .case-study-navigation { margin-bottom: 18px; }
+
+.portfolio-site .case-study-back-link {
+  min-height: 48px;
+  gap: 8px;
+  padding-inline: 0;
+  color: hsl(var(--muted-foreground));
+  text-decoration: none;
+}
+
+.portfolio-site .case-study-back-link:hover { color: hsl(var(--primary)); }
+
+.portfolio-site .case-study-header {
+  padding: 0 0 42px;
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.portfolio-site .case-study-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 9px 24px;
+  padding: 12px 0;
+  border-top: 1px solid hsl(var(--foreground) / 0.35);
+  border-bottom: 1px solid hsl(var(--border));
+  color: hsl(var(--muted-foreground));
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.portfolio-site .case-study-kicker { margin-top: 32px; }
+
+.portfolio-site .case-study-title {
+  max-width: 920px;
+  margin: 0;
+  font-size: 56px;
+  font-weight: 500;
+  line-height: 1.08;
+}
+
+.portfolio-site .case-study-summary {
+  max-width: 760px;
+  margin: 19px 0 0;
+  color: hsl(var(--muted-foreground));
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.portfolio-site .case-study-article { border-bottom: 1px solid hsl(var(--border)); }
+
+.portfolio-site .case-study-section {
+  display: grid;
+  grid-template-columns: minmax(190px, 0.36fr) minmax(0, 1fr);
+  gap: 42px;
+  padding: 32px 0 36px;
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.portfolio-site .case-study-section:last-child { border-bottom: 0; }
+
+.portfolio-site .case-study-section-heading p {
+  margin: 3px 0 11px;
+  color: hsl(var(--primary));
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.portfolio-site .case-study-section-heading h2 {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.portfolio-site .case-study-section-content > p {
+  margin: 0 0 14px;
+  color: hsl(var(--muted-foreground));
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.portfolio-site .case-study-section-content > p:last-child { margin-bottom: 0; }
+
+.portfolio-site .case-study-flow,
+.portfolio-site .case-study-point-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.portfolio-site .case-study-flow li,
+.portfolio-site .case-study-point-list li {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: 10px;
+  padding: 12px 0;
+  border-top: 1px solid hsl(var(--border));
+}
+
+.portfolio-site .case-study-flow li > span,
+.portfolio-site .case-study-point-list li > span {
+  color: hsl(var(--accent));
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.portfolio-site .case-study-flow h3 {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.portfolio-site .case-study-flow p,
+.portfolio-site .case-study-point-list p {
+  margin: 0;
+  color: hsl(var(--muted-foreground));
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.portfolio-site .case-study-tools { margin-top: 0; }
+
+.portfolio-site .case-study-evidence-note {
+  margin-top: 18px !important;
+  padding: 12px 15px;
+  border-left: 2px solid hsl(var(--accent));
+  background: hsl(var(--card) / 0.7);
+}
+
+.portfolio-site .case-study-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding-top: 22px;
+}
+
+.portfolio-site .case-study-footer p {
+  margin: 0;
+  color: hsl(var(--muted-foreground));
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 680px) {
+  .portfolio-site .selected-work-section { padding: 62px 20px 56px; }
+  .portfolio-site .selected-work-heading { grid-template-columns: minmax(0, 1fr); gap: 13px; margin-bottom: 22px; }
+  .portfolio-site .selected-work-heading h2 { font-size: 38px; }
+  .portfolio-site .selected-work-heading > p { font-size: 14px; }
+  .portfolio-site .project-row { grid-template-columns: 34px minmax(0, 1fr); gap: 10px; padding: 22px 0 24px; }
+  .portfolio-site .project-copy h3 { font-size: 21px; }
+  .portfolio-site .project-description { font-size: 13px; }
+  .portfolio-site .project-tools li,
+  .portfolio-site .case-study-tools li { font-size: 9px; }
+  .portfolio-site .project-actions { align-items: flex-start; flex-direction: column; }
+  .portfolio-site .case-study-shell { width: calc(100% - 36px); padding-top: 14px; }
+  .portfolio-site .case-study-header { padding-bottom: 30px; }
+  .portfolio-site .case-study-meta { font-size: 9px; }
+  .portfolio-site .case-study-kicker { margin-top: 24px; }
+  .portfolio-site .case-study-title { font-size: 38px; }
+  .portfolio-site .case-study-summary { font-size: 15px; }
+  .portfolio-site .case-study-section { grid-template-columns: minmax(0, 1fr); gap: 13px; padding: 25px 0 28px; }
+  .portfolio-site .case-study-section-heading h2 { font-size: 22px; }
+  .portfolio-site .case-study-footer { align-items: flex-start; flex-direction: column; }
+}

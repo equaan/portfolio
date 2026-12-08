@@ -16,3 +16,4 @@
 
 - [Backstage IDP for Multi-Cloud Provisioning](/projects/backstage-idp): Technical deep-dive on building an Internal Developer Platform with Backstage.io, Terraform, and a GitOps PR workflow across AWS, Azure, and GCP.
 - [Local Guide Booking: A DevSecOps Delivery Chain](/projects/local-guide-booking): Technical deep-dive on an 11-stage Jenkins pipeline with quality and vulnerability gates, immutable Docker releases, and GitOps deployment to K3s via Ansible, Helm, and Argo CD.
+- [Cloud Cost Optimization Engine](/projects/cloud-cost-optimization): Evidence-led review of a Bash and AWS CLI script that copies dated Jenkins logs to S3; reported savings are not treated as verified without supporting cost records.
