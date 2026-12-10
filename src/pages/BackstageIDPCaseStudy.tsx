@@ -8,6 +8,7 @@ const BackstageIDPCaseStudy = () => (
   <>
     <Helmet>
       <title>Backstage IDP Case Study — Multi-Cloud Onboarding | Equaan</title>
+      <meta name="title" content="Backstage IDP Case Study — Multi-Cloud Onboarding | Equaan" />
       <meta name="description" content="How a Backstage portal, reusable templates, and versioned Terraform modules produce reviewable infrastructure pull requests across AWS, Azure, and GCP." />
       <link rel="canonical" href={url} />
       <meta property="og:type" content="article" />
@@ -15,6 +16,7 @@ const BackstageIDPCaseStudy = () => (
       <meta property="og:description" content="A three-repository Backstage workflow for form-driven templates, tagged infrastructure modules, and reviewed GitHub pull requests." />
       <meta property="og:url" content={url} />
       <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:url" content={url} />
       <meta name="twitter:title" content="Backstage IDP Case Study — Multi-Cloud Onboarding" />
       <meta name="twitter:description" content="Backstage templates, reusable Terraform modules, and a reviewable GitOps handoff." />
       <script type="application/ld+json">{JSON.stringify({

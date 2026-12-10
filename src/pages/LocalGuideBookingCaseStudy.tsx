@@ -8,6 +8,7 @@ const LocalGuideBookingCaseStudy = () => (
   <>
     <Helmet>
       <title>Local Guide Booking Case Study — DevSecOps Lab | Equaan</title>
+      <meta name="title" content="Local Guide Booking Case Study — DevSecOps Lab | Equaan" />
       <meta name="description" content="A Flask course project with an 11-stage Jenkins pipeline, test and security gates, immutable Docker releases, GitOps deployment to local K3s, and monitoring." />
       <link rel="canonical" href={url} />
       <meta property="og:type" content="article" />
@@ -15,6 +16,7 @@ const LocalGuideBookingCaseStudy = () => (
       <meta property="og:description" content="A tested Flask booking app delivered through Jenkins, SonarQube, Trivy, Docker, Argo CD, and a single-node K3s lab." />
       <meta property="og:url" content={url} />
       <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:url" content={url} />
       <meta name="twitter:title" content="Local Guide Booking — DevSecOps Delivery Lab" />
       <meta name="twitter:description" content="A local-lab delivery chain from tests and security gates to GitOps deployment and monitoring." />
       <script type="application/ld+json">{JSON.stringify({

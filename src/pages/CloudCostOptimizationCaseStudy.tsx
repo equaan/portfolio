@@ -8,6 +8,7 @@ const CloudCostOptimizationCaseStudy = () => (
   <>
     <Helmet>
       <title>Cloud Cost Optimization Case Study — Jenkins Logs to S3 | Equaan</title>
+      <meta name="title" content="Cloud Cost Optimization Case Study — Jenkins Logs to S3 | Equaan" />
       <meta name="description" content="A Bash and AWS CLI workflow that copies dated Jenkins build logs to S3. The implementation and limits are separated from unverified savings claims." />
       <link rel="canonical" href={url} />
       <meta property="og:type" content="article" />
@@ -15,6 +16,7 @@ const CloudCostOptimizationCaseStudy = () => (
       <meta property="og:description" content="A repository-based review of a Jenkins log archival script, its S3 workflow, and the evidence limits around cost savings." />
       <meta property="og:url" content={url} />
       <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:url" content={url} />
       <meta name="twitter:title" content="Cloud Cost Optimization — Jenkins Logs to S3" />
       <meta name="twitter:description" content="Bash, AWS CLI, S3 lifecycle intent, and an evidence-led look at a Jenkins log archival project." />
       <script type="application/ld+json">{JSON.stringify({
